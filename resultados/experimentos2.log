@@ -1,0 +1,523 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆ| 391/391 [00:00<00:00, 17773.44it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: neuralmind/bert-large-portuguese-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+memory allocation of 67107185 bytes failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+=== retomada 07:41 ===
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|##########| 391/391 [00:00<00:00, 23664.83it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: neuralmind/bert-large-portuguese-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\torch\optim\adam.py:183: UserWarning: nvmlInit_v2 failed; omitting per-process memory info from CUDA out-of-memory messages. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10\cuda\CUDACachingAllocator.cpp:1459.)
+  state["exp_avg_sq"] = torch.zeros_like(
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "E:\projetos\tde02-toxicidade\treino.py", line 73, in treinar
+    trainer.train()
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\transformers\trainer.py", line 1559, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\transformers\trainer.py", line 1643, in _inner_training_loop
+    self._run_epoch(
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\transformers\trainer.py", line 1915, in _run_epoch
+    self.optimizer.step()
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\torch\optim\lr_scheduler.py", line 166, in wrapper
+    return func.__get__(opt, opt.__class__)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\accelerate\optimizer.py", line 173, in step
+    self.scaler.step(self.optimizer, closure)
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\torch\amp\grad_scaler.py", line 465, in step
+    retval = optimizer.step(*args, **kwargs_)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\accelerate\optimizer.py", line 218, in patched_step
+    return method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\torch\optim\optimizer.py", line 567, in wrapper
+    out = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\torch\optim\optimizer.py", line 79, in _use_grad
+    ret = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\torch\optim\adam.py", line 239, in step
+    has_complex = self._init_group(
+                  ^^^^^^^^^^^^^^^^^
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\torch\optim\adam.py", line 183, in _init_group
+    state["exp_avg_sq"] = torch.zeros_like(
+                          ^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 16.00 MiB. GPU 0 has a total capacity of 12.00 GiB of which 6.28 GiB is free. Of the allocated memory 4.53 GiB is allocated by PyTorch, and 141.41 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+memory allocation of 67026525 bytes failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+[large_lr1e-05] não terminou (provável falta de memória); seguindo com o base
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|##########| 391/391 [00:00<00:00, 27855.17it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: neuralmind/bert-large-portuguese-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+classifier.bias                            | MISSING    | 
+classifier.weight                          | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\torch\optim\adam.py:179: UserWarning: nvmlInit_v2 failed; omitting per-process memory info from CUDA out-of-memory messages. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\c10\cuda\CUDACachingAllocator.cpp:1459.)
+  state["exp_avg"] = torch.zeros_like(
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "E:\projetos\tde02-toxicidade\treino.py", line 73, in treinar
+    trainer.train()
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\transformers\trainer.py", line 1559, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\transformers\trainer.py", line 1643, in _inner_training_loop
+    self._run_epoch(
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\transformers\trainer.py", line 1915, in _run_epoch
+    self.optimizer.step()
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\torch\optim\lr_scheduler.py", line 166, in wrapper
+    return func.__get__(opt, opt.__class__)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\accelerate\optimizer.py", line 173, in step
+    self.scaler.step(self.optimizer, closure)
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\torch\amp\grad_scaler.py", line 465, in step
+    retval = optimizer.step(*args, **kwargs_)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\accelerate\optimizer.py", line 218, in patched_step
+    return method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\torch\optim\optimizer.py", line 567, in wrapper
+    out = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\torch\optim\optimizer.py", line 79, in _use_grad
+    ret = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\torch\optim\adam.py", line 239, in step
+    has_complex = self._init_group(
+                  ^^^^^^^^^^^^^^^^^
+  File "E:\projetos\tde02-toxicidade\.venv\Lib\site-packages\torch\optim\adam.py", line 179, in _init_group
+    state["exp_avg"] = torch.zeros_like(
+                       ^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 16.00 MiB. GPU 0 has a total capacity of 12.00 GiB of which 6.03 GiB is free. Of the allocated memory 4.79 GiB is allocated by PyTorch, and 133.40 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+memory allocation of 54775719 bytes failed
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+[large_lr2e-05] não terminou (provável falta de memória); seguindo com o base
+melhor configuração na validação: {'modelo': 'neuralmind/bert-base-portuguese-cased', 'lr': 2e-05, 'epocas': 4, 'prefixo': 'base'}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 24863.46it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: neuralmind/bert-base-portuguese-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{'loss': '0.687', 'grad_norm': '3.168', 'learning_rate': '2.333e-06', 'epoch': '0.04762'}
+{'loss': '0.6803', 'grad_norm': '2.234', 'learning_rate': '4.714e-06', 'epoch': '0.09524'}
+{'loss': '0.6343', 'grad_norm': '3.334', 'learning_rate': '7.095e-06', 'epoch': '0.1429'}
+{'loss': '0.5916', 'grad_norm': '7.099', 'learning_rate': '9.476e-06', 'epoch': '0.1905'}
+{'loss': '0.5451', 'grad_norm': '5.201', 'learning_rate': '1.186e-05', 'epoch': '0.2381'}
+{'loss': '0.5003', 'grad_norm': '5.004', 'learning_rate': '1.424e-05', 'epoch': '0.2857'}
+{'loss': '0.523', 'grad_norm': '5.153', 'learning_rate': '1.662e-05', 'epoch': '0.3333'}
+{'loss': '0.4972', 'grad_norm': '7.283', 'learning_rate': '1.9e-05', 'epoch': '0.381'}
+{'loss': '0.493', 'grad_norm': '2.745', 'learning_rate': '1.985e-05', 'epoch': '0.4286'}
+{'loss': '0.5008', 'grad_norm': '4.215', 'learning_rate': '1.958e-05', 'epoch': '0.4762'}
+{'loss': '0.4735', 'grad_norm': '4.907', 'learning_rate': '1.932e-05', 'epoch': '0.5238'}
+{'loss': '0.4961', 'grad_norm': '3.562', 'learning_rate': '1.905e-05', 'epoch': '0.5714'}
+{'loss': '0.4993', 'grad_norm': '5.222', 'learning_rate': '1.879e-05', 'epoch': '0.619'}
+{'loss': '0.4813', 'grad_norm': '3.912', 'learning_rate': '1.852e-05', 'epoch': '0.6667'}
+{'loss': '0.492', 'grad_norm': '4.335', 'learning_rate': '1.826e-05', 'epoch': '0.7143'}
+{'loss': '0.4744', 'grad_norm': '4.777', 'learning_rate': '1.799e-05', 'epoch': '0.7619'}
+{'loss': '0.4893', 'grad_norm': '4.974', 'learning_rate': '1.773e-05', 'epoch': '0.8095'}
+{'loss': '0.4303', 'grad_norm': '17.98', 'learning_rate': '1.747e-05', 'epoch': '0.8571'}
+{'loss': '0.4496', 'grad_norm': '3.627', 'learning_rate': '1.72e-05', 'epoch': '0.9048'}
+{'loss': '0.4333', 'grad_norm': '3.575', 'learning_rate': '1.694e-05', 'epoch': '0.9524'}
+{'loss': '0.4772', 'grad_norm': '5.665', 'learning_rate': '1.667e-05', 'epoch': '1'}
+{'eval_loss': '0.4679', 'eval_f1_macro': '0.7576', 'eval_runtime': '2.342', 'eval_samples_per_second': '896.6', 'eval_steps_per_second': '14.09', 'epoch': '1'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.81it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.81it/s]
+{'loss': '0.419', 'grad_norm': '7.676', 'learning_rate': '1.641e-05', 'epoch': '1.048'}
+{'loss': '0.4096', 'grad_norm': '5.254', 'learning_rate': '1.614e-05', 'epoch': '1.095'}
+{'loss': '0.4084', 'grad_norm': '6.545', 'learning_rate': '1.588e-05', 'epoch': '1.143'}
+{'loss': '0.3899', 'grad_norm': '5.084', 'learning_rate': '1.561e-05', 'epoch': '1.19'}
+{'loss': '0.3924', 'grad_norm': '4.296', 'learning_rate': '1.535e-05', 'epoch': '1.238'}
+{'loss': '0.405', 'grad_norm': '14.28', 'learning_rate': '1.508e-05', 'epoch': '1.286'}
+{'loss': '0.4092', 'grad_norm': '11.55', 'learning_rate': '1.482e-05', 'epoch': '1.333'}
+{'loss': '0.403', 'grad_norm': '24.54', 'learning_rate': '1.456e-05', 'epoch': '1.381'}
+{'loss': '0.3883', 'grad_norm': '7.077', 'learning_rate': '1.429e-05', 'epoch': '1.429'}
+{'loss': '0.3595', 'grad_norm': '4.303', 'learning_rate': '1.403e-05', 'epoch': '1.476'}
+{'loss': '0.4096', 'grad_norm': '9.253', 'learning_rate': '1.376e-05', 'epoch': '1.524'}
+{'loss': '0.3761', 'grad_norm': '6.941', 'learning_rate': '1.35e-05', 'epoch': '1.571'}
+{'loss': '0.4039', 'grad_norm': '6.099', 'learning_rate': '1.323e-05', 'epoch': '1.619'}
+{'loss': '0.3988', 'grad_norm': '4.393', 'learning_rate': '1.297e-05', 'epoch': '1.667'}
+{'loss': '0.3667', 'grad_norm': '12.61', 'learning_rate': '1.27e-05', 'epoch': '1.714'}
+{'loss': '0.3989', 'grad_norm': '6.623', 'learning_rate': '1.244e-05', 'epoch': '1.762'}
+{'loss': '0.3807', 'grad_norm': '18.7', 'learning_rate': '1.217e-05', 'epoch': '1.81'}
+{'loss': '0.4161', 'grad_norm': '7.099', 'learning_rate': '1.191e-05', 'epoch': '1.857'}
+{'loss': '0.3927', 'grad_norm': '7.73', 'learning_rate': '1.165e-05', 'epoch': '1.905'}
+{'loss': '0.4041', 'grad_norm': '2.662', 'learning_rate': '1.138e-05', 'epoch': '1.952'}
+{'loss': '0.4194', 'grad_norm': '3.289', 'learning_rate': '1.112e-05', 'epoch': '2'}
+{'eval_loss': '0.4579', 'eval_f1_macro': '0.765', 'eval_runtime': '2.337', 'eval_samples_per_second': '898.6', 'eval_steps_per_second': '14.12', 'epoch': '2'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.48it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.48it/s]
+{'loss': '0.3219', 'grad_norm': '9.411', 'learning_rate': '1.085e-05', 'epoch': '2.048'}
+{'loss': '0.3465', 'grad_norm': '3.941', 'learning_rate': '1.059e-05', 'epoch': '2.095'}
+{'loss': '0.2939', 'grad_norm': '5.587', 'learning_rate': '1.032e-05', 'epoch': '2.143'}
+{'loss': '0.3261', 'grad_norm': '6.755', 'learning_rate': '1.006e-05', 'epoch': '2.19'}
+{'loss': '0.2904', 'grad_norm': '7.35', 'learning_rate': '9.794e-06', 'epoch': '2.238'}
+{'loss': '0.3051', 'grad_norm': '8.896', 'learning_rate': '9.529e-06', 'epoch': '2.286'}
+{'loss': '0.2902', 'grad_norm': '5.148', 'learning_rate': '9.265e-06', 'epoch': '2.333'}
+{'loss': '0.292', 'grad_norm': '6.73', 'learning_rate': '9e-06', 'epoch': '2.381'}
+{'loss': '0.3106', 'grad_norm': '24.2', 'learning_rate': '8.735e-06', 'epoch': '2.429'}
+{'loss': '0.3189', 'grad_norm': '7.929', 'learning_rate': '8.471e-06', 'epoch': '2.476'}
+{'loss': '0.2999', 'grad_norm': '13.32', 'learning_rate': '8.206e-06', 'epoch': '2.524'}
+{'loss': '0.3106', 'grad_norm': '12.56', 'learning_rate': '7.942e-06', 'epoch': '2.571'}
+{'loss': '0.3251', 'grad_norm': '8.241', 'learning_rate': '7.677e-06', 'epoch': '2.619'}
+{'loss': '0.3006', 'grad_norm': '8.334', 'learning_rate': '7.413e-06', 'epoch': '2.667'}
+{'loss': '0.3349', 'grad_norm': '6.773', 'learning_rate': '7.148e-06', 'epoch': '2.714'}
+{'loss': '0.2955', 'grad_norm': '4.44', 'learning_rate': '6.884e-06', 'epoch': '2.762'}
+{'loss': '0.3084', 'grad_norm': '5.128', 'learning_rate': '6.619e-06', 'epoch': '2.81'}
+{'loss': '0.268', 'grad_norm': '5.525', 'learning_rate': '6.354e-06', 'epoch': '2.857'}
+{'loss': '0.2986', 'grad_norm': '15.94', 'learning_rate': '6.09e-06', 'epoch': '2.905'}
+{'loss': '0.284', 'grad_norm': '5.35', 'learning_rate': '5.825e-06', 'epoch': '2.952'}
+{'loss': '0.3149', 'grad_norm': '7.542', 'learning_rate': '5.561e-06', 'epoch': '3'}
+{'eval_loss': '0.5701', 'eval_f1_macro': '0.7705', 'eval_runtime': '2.337', 'eval_samples_per_second': '898.7', 'eval_steps_per_second': '14.12', 'epoch': '3'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.72it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.72it/s]
+{'loss': '0.2259', 'grad_norm': '10.4', 'learning_rate': '5.296e-06', 'epoch': '3.048'}
+{'loss': '0.2519', 'grad_norm': '22.13', 'learning_rate': '5.032e-06', 'epoch': '3.095'}
+{'loss': '0.2288', 'grad_norm': '1.632', 'learning_rate': '4.767e-06', 'epoch': '3.143'}
+{'loss': '0.219', 'grad_norm': '6.637', 'learning_rate': '4.503e-06', 'epoch': '3.19'}
+{'loss': '0.2179', 'grad_norm': '4.906', 'learning_rate': '4.238e-06', 'epoch': '3.238'}
+{'loss': '0.2558', 'grad_norm': '12.61', 'learning_rate': '3.974e-06', 'epoch': '3.286'}
+{'loss': '0.233', 'grad_norm': '7.663', 'learning_rate': '3.709e-06', 'epoch': '3.333'}
+{'loss': '0.243', 'grad_norm': '11.3', 'learning_rate': '3.444e-06', 'epoch': '3.381'}
+{'loss': '0.1814', 'grad_norm': '9.214', 'learning_rate': '3.18e-06', 'epoch': '3.429'}
+{'loss': '0.213', 'grad_norm': '15.53', 'learning_rate': '2.915e-06', 'epoch': '3.476'}
+{'loss': '0.2233', 'grad_norm': '7.056', 'learning_rate': '2.651e-06', 'epoch': '3.524'}
+{'loss': '0.2477', 'grad_norm': '6.906', 'learning_rate': '2.386e-06', 'epoch': '3.571'}
+{'loss': '0.2223', 'grad_norm': '19.98', 'learning_rate': '2.122e-06', 'epoch': '3.619'}
+{'loss': '0.2243', 'grad_norm': '2.859', 'learning_rate': '1.857e-06', 'epoch': '3.667'}
+{'loss': '0.2026', 'grad_norm': '15.04', 'learning_rate': '1.593e-06', 'epoch': '3.714'}
+{'loss': '0.2319', 'grad_norm': '11.37', 'learning_rate': '1.328e-06', 'epoch': '3.762'}
+{'loss': '0.2539', 'grad_norm': '11.02', 'learning_rate': '1.063e-06', 'epoch': '3.81'}
+{'loss': '0.221', 'grad_norm': '6.212', 'learning_rate': '7.989e-07', 'epoch': '3.857'}
+{'loss': '0.2663', 'grad_norm': '5.647', 'learning_rate': '5.344e-07', 'epoch': '3.905'}
+{'loss': '0.2279', 'grad_norm': '10.82', 'learning_rate': '2.698e-07', 'epoch': '3.952'}
+{'loss': '0.2706', 'grad_norm': '11.67', 'learning_rate': '5.291e-09', 'epoch': '4'}
+{'eval_loss': '0.6441', 'eval_f1_macro': '0.7673', 'eval_runtime': '2.397', 'eval_samples_per_second': '876', 'eval_steps_per_second': '13.77', 'epoch': '4'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.63it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.63it/s]
+{'train_runtime': '338.6', 'train_samples_per_second': '198.5', 'train_steps_per_second': '12.4', 'train_loss': '0.3631', 'epoch': '4'}
+[base_lr2e-05_s7] F1 val = 0.7705 em 339 s
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 24859.02it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: neuralmind/bert-base-portuguese-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{'loss': '0.6909', 'grad_norm': '1.925', 'learning_rate': '2.333e-06', 'epoch': '0.04762'}
+{'loss': '0.683', 'grad_norm': '1.425', 'learning_rate': '4.714e-06', 'epoch': '0.09524'}
+{'loss': '0.6587', 'grad_norm': '1.874', 'learning_rate': '7.095e-06', 'epoch': '0.1429'}
+{'loss': '0.5675', 'grad_norm': '3.937', 'learning_rate': '9.476e-06', 'epoch': '0.1905'}
+{'loss': '0.5318', 'grad_norm': '4.278', 'learning_rate': '1.186e-05', 'epoch': '0.2381'}
+{'loss': '0.5158', 'grad_norm': '4.043', 'learning_rate': '1.424e-05', 'epoch': '0.2857'}
+{'loss': '0.5069', 'grad_norm': '11.07', 'learning_rate': '1.662e-05', 'epoch': '0.3333'}
+{'loss': '0.4854', 'grad_norm': '8.331', 'learning_rate': '1.9e-05', 'epoch': '0.381'}
+{'loss': '0.4816', 'grad_norm': '8.291', 'learning_rate': '1.985e-05', 'epoch': '0.4286'}
+{'loss': '0.4936', 'grad_norm': '3.154', 'learning_rate': '1.958e-05', 'epoch': '0.4762'}
+{'loss': '0.4534', 'grad_norm': '5.173', 'learning_rate': '1.932e-05', 'epoch': '0.5238'}
+{'loss': '0.4512', 'grad_norm': '5.897', 'learning_rate': '1.905e-05', 'epoch': '0.5714'}
+{'loss': '0.4682', 'grad_norm': '6.026', 'learning_rate': '1.879e-05', 'epoch': '0.619'}
+{'loss': '0.4889', 'grad_norm': '5.453', 'learning_rate': '1.852e-05', 'epoch': '0.6667'}
+{'loss': '0.479', 'grad_norm': '2.219', 'learning_rate': '1.826e-05', 'epoch': '0.7143'}
+{'loss': '0.4688', 'grad_norm': '5.889', 'learning_rate': '1.799e-05', 'epoch': '0.7619'}
+{'loss': '0.5047', 'grad_norm': '5.557', 'learning_rate': '1.773e-05', 'epoch': '0.8095'}
+{'loss': '0.475', 'grad_norm': '9.41', 'learning_rate': '1.747e-05', 'epoch': '0.8571'}
+{'loss': '0.4963', 'grad_norm': '3.655', 'learning_rate': '1.72e-05', 'epoch': '0.9048'}
+{'loss': '0.471', 'grad_norm': '4.748', 'learning_rate': '1.694e-05', 'epoch': '0.9524'}
+{'loss': '0.4623', 'grad_norm': '5.253', 'learning_rate': '1.667e-05', 'epoch': '1'}
+{'eval_loss': '0.5355', 'eval_f1_macro': '0.7604', 'eval_runtime': '2.364', 'eval_samples_per_second': '888.3', 'eval_steps_per_second': '13.96', 'epoch': '1'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.71it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.71it/s]
+{'loss': '0.4188', 'grad_norm': '2.026', 'learning_rate': '1.641e-05', 'epoch': '1.048'}
+{'loss': '0.3789', 'grad_norm': '8.408', 'learning_rate': '1.614e-05', 'epoch': '1.095'}
+{'loss': '0.4155', 'grad_norm': '4.278', 'learning_rate': '1.588e-05', 'epoch': '1.143'}
+{'loss': '0.4128', 'grad_norm': '3.351', 'learning_rate': '1.561e-05', 'epoch': '1.19'}
+{'loss': '0.4087', 'grad_norm': '15.58', 'learning_rate': '1.535e-05', 'epoch': '1.238'}
+{'loss': '0.388', 'grad_norm': '5.051', 'learning_rate': '1.508e-05', 'epoch': '1.286'}
+{'loss': '0.4007', 'grad_norm': '7.712', 'learning_rate': '1.482e-05', 'epoch': '1.333'}
+{'loss': '0.4008', 'grad_norm': '13.21', 'learning_rate': '1.456e-05', 'epoch': '1.381'}
+{'loss': '0.3861', 'grad_norm': '4.032', 'learning_rate': '1.429e-05', 'epoch': '1.429'}
+{'loss': '0.4014', 'grad_norm': '7.301', 'learning_rate': '1.403e-05', 'epoch': '1.476'}
+{'loss': '0.4144', 'grad_norm': '3.461', 'learning_rate': '1.376e-05', 'epoch': '1.524'}
+{'loss': '0.3998', 'grad_norm': '7.489', 'learning_rate': '1.35e-05', 'epoch': '1.571'}
+{'loss': '0.4007', 'grad_norm': '4.131', 'learning_rate': '1.323e-05', 'epoch': '1.619'}
+{'loss': '0.3751', 'grad_norm': '7.255', 'learning_rate': '1.297e-05', 'epoch': '1.667'}
+{'loss': '0.3783', 'grad_norm': '5.904', 'learning_rate': '1.27e-05', 'epoch': '1.714'}
+{'loss': '0.3853', 'grad_norm': '4.666', 'learning_rate': '1.244e-05', 'epoch': '1.762'}
+{'loss': '0.4138', 'grad_norm': '5.188', 'learning_rate': '1.217e-05', 'epoch': '1.81'}
+{'loss': '0.3982', 'grad_norm': '5.129', 'learning_rate': '1.191e-05', 'epoch': '1.857'}
+{'loss': '0.3585', 'grad_norm': '6.834', 'learning_rate': '1.165e-05', 'epoch': '1.905'}
+{'loss': '0.3585', 'grad_norm': '3.731', 'learning_rate': '1.138e-05', 'epoch': '1.952'}
+{'loss': '0.3592', 'grad_norm': '9.421', 'learning_rate': '1.112e-05', 'epoch': '2'}
+{'eval_loss': '0.509', 'eval_f1_macro': '0.7671', 'eval_runtime': '2.387', 'eval_samples_per_second': '879.8', 'eval_steps_per_second': '13.82', 'epoch': '2'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.54it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.54it/s]
+{'loss': '0.2963', 'grad_norm': '22.74', 'learning_rate': '1.085e-05', 'epoch': '2.048'}
+{'loss': '0.2802', 'grad_norm': '11.47', 'learning_rate': '1.059e-05', 'epoch': '2.095'}
+{'loss': '0.3175', 'grad_norm': '5.574', 'learning_rate': '1.032e-05', 'epoch': '2.143'}
+{'loss': '0.2761', 'grad_norm': '4.882', 'learning_rate': '1.006e-05', 'epoch': '2.19'}
+{'loss': '0.2874', 'grad_norm': '11.16', 'learning_rate': '9.794e-06', 'epoch': '2.238'}
+{'loss': '0.3051', 'grad_norm': '7.296', 'learning_rate': '9.529e-06', 'epoch': '2.286'}
+{'loss': '0.2885', 'grad_norm': '6.734', 'learning_rate': '9.265e-06', 'epoch': '2.333'}
+{'loss': '0.3204', 'grad_norm': '8.155', 'learning_rate': '9e-06', 'epoch': '2.381'}
+{'loss': '0.2799', 'grad_norm': '0.8401', 'learning_rate': '8.735e-06', 'epoch': '2.429'}
+{'loss': '0.2989', 'grad_norm': '12.57', 'learning_rate': '8.471e-06', 'epoch': '2.476'}
+{'loss': '0.2754', 'grad_norm': '9.191', 'learning_rate': '8.206e-06', 'epoch': '2.524'}
+{'loss': '0.2893', 'grad_norm': '11.77', 'learning_rate': '7.942e-06', 'epoch': '2.571'}
+{'loss': '0.2909', 'grad_norm': '7.705', 'learning_rate': '7.677e-06', 'epoch': '2.619'}
+{'loss': '0.348', 'grad_norm': '16.59', 'learning_rate': '7.413e-06', 'epoch': '2.667'}
+{'loss': '0.3223', 'grad_norm': '1.578', 'learning_rate': '7.148e-06', 'epoch': '2.714'}
+{'loss': '0.2609', 'grad_norm': '6.946', 'learning_rate': '6.884e-06', 'epoch': '2.762'}
+{'loss': '0.281', 'grad_norm': '7.231', 'learning_rate': '6.619e-06', 'epoch': '2.81'}
+{'loss': '0.2966', 'grad_norm': '4.146', 'learning_rate': '6.354e-06', 'epoch': '2.857'}
+{'loss': '0.2973', 'grad_norm': '4.42', 'learning_rate': '6.09e-06', 'epoch': '2.905'}
+{'loss': '0.3662', 'grad_norm': '4.155', 'learning_rate': '5.825e-06', 'epoch': '2.952'}
+{'loss': '0.2756', 'grad_norm': '12.98', 'learning_rate': '5.561e-06', 'epoch': '3'}
+{'eval_loss': '0.557', 'eval_f1_macro': '0.7646', 'eval_runtime': '2.357', 'eval_samples_per_second': '891.1', 'eval_steps_per_second': '14', 'epoch': '3'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.69it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.69it/s]
+{'loss': '0.177', 'grad_norm': '10.41', 'learning_rate': '5.296e-06', 'epoch': '3.048'}
+{'loss': '0.2472', 'grad_norm': '1.909', 'learning_rate': '5.032e-06', 'epoch': '3.095'}
+{'loss': '0.2485', 'grad_norm': '11.96', 'learning_rate': '4.767e-06', 'epoch': '3.143'}
+{'loss': '0.2324', 'grad_norm': '6.171', 'learning_rate': '4.503e-06', 'epoch': '3.19'}
+{'loss': '0.2394', 'grad_norm': '5.562', 'learning_rate': '4.238e-06', 'epoch': '3.238'}
+{'loss': '0.2432', 'grad_norm': '15.04', 'learning_rate': '3.974e-06', 'epoch': '3.286'}
+{'loss': '0.1862', 'grad_norm': '17.1', 'learning_rate': '3.709e-06', 'epoch': '3.333'}
+{'loss': '0.2446', 'grad_norm': '16.35', 'learning_rate': '3.444e-06', 'epoch': '3.381'}
+{'loss': '0.1583', 'grad_norm': '25.73', 'learning_rate': '3.18e-06', 'epoch': '3.429'}
+{'loss': '0.2662', 'grad_norm': '15.59', 'learning_rate': '2.915e-06', 'epoch': '3.476'}
+{'loss': '0.2346', 'grad_norm': '2.767', 'learning_rate': '2.651e-06', 'epoch': '3.524'}
+{'loss': '0.2209', 'grad_norm': '19.84', 'learning_rate': '2.386e-06', 'epoch': '3.571'}
+{'loss': '0.2138', 'grad_norm': '6.19', 'learning_rate': '2.122e-06', 'epoch': '3.619'}
+{'loss': '0.1969', 'grad_norm': '2.157', 'learning_rate': '1.857e-06', 'epoch': '3.667'}
+{'loss': '0.2243', 'grad_norm': '19.6', 'learning_rate': '1.593e-06', 'epoch': '3.714'}
+{'loss': '0.1901', 'grad_norm': '5.445', 'learning_rate': '1.328e-06', 'epoch': '3.762'}
+{'loss': '0.207', 'grad_norm': '14.35', 'learning_rate': '1.063e-06', 'epoch': '3.81'}
+{'loss': '0.1989', 'grad_norm': '22.78', 'learning_rate': '7.989e-07', 'epoch': '3.857'}
+{'loss': '0.181', 'grad_norm': '15.46', 'learning_rate': '5.344e-07', 'epoch': '3.905'}
+{'loss': '0.2001', 'grad_norm': '13.73', 'learning_rate': '2.698e-07', 'epoch': '3.952'}
+{'loss': '0.2853', 'grad_norm': '7.895', 'learning_rate': '5.291e-09', 'epoch': '4'}
+{'eval_loss': '0.6822', 'eval_f1_macro': '0.7631', 'eval_runtime': '2.41', 'eval_samples_per_second': '871.3', 'eval_steps_per_second': '13.69', 'epoch': '4'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.29it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.29it/s]
+{'train_runtime': '368', 'train_samples_per_second': '182.6', 'train_steps_per_second': '11.41', 'train_loss': '0.3564', 'epoch': '4'}
+[base_lr2e-05_s2026] F1 val = 0.7671 em 369 s
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 16451.82it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: neuralmind/bert-base-portuguese-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{'loss': '0.6811', 'grad_norm': '4.063', 'learning_rate': '1.963e-05', 'epoch': '0.4762'}
+{'loss': '0.5747', 'grad_norm': '6.434', 'learning_rate': '1.698e-05', 'epoch': '0.9524'}
+{'eval_loss': '0.5456', 'eval_f1_macro': '0.7315', 'eval_runtime': '2.7', 'eval_samples_per_second': '777.7', 'eval_steps_per_second': '12.22', 'epoch': '1'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.38it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.37it/s]
+{'loss': '0.4893', 'grad_norm': '7.585', 'learning_rate': '1.434e-05', 'epoch': '1.429'}
+{'loss': '0.4678', 'grad_norm': '7.947', 'learning_rate': '1.169e-05', 'epoch': '1.905'}
+{'eval_loss': '0.5344', 'eval_f1_macro': '0.7344', 'eval_runtime': '2.714', 'eval_samples_per_second': '773.9', 'eval_steps_per_second': '12.16', 'epoch': '2'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.44it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.44it/s]
+{'loss': '0.3966', 'grad_norm': '5.848', 'learning_rate': '9.048e-06', 'epoch': '2.381'}
+{'loss': '0.3438', 'grad_norm': '6.612', 'learning_rate': '6.402e-06', 'epoch': '2.857'}
+{'eval_loss': '0.5865', 'eval_f1_macro': '0.7367', 'eval_runtime': '2.719', 'eval_samples_per_second': '772.5', 'eval_steps_per_second': '12.14', 'epoch': '3'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.49it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.49it/s]
+{'loss': '0.2833', 'grad_norm': '1.697', 'learning_rate': '3.757e-06', 'epoch': '3.333'}
+{'loss': '0.2714', 'grad_norm': '10.51', 'learning_rate': '1.111e-06', 'epoch': '3.81'}
+{'eval_loss': '0.628', 'eval_f1_macro': '0.7392', 'eval_runtime': '2.696', 'eval_samples_per_second': '778.9', 'eval_steps_per_second': '12.24', 'epoch': '4'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.42it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.42it/s]
+{'train_runtime': '58.47', 'train_samples_per_second': '114.9', 'train_steps_per_second': '7.183', 'train_loss': '0.4292', 'epoch': '4'}
+[curva_10] F1 val = 0.7392 em 59 s
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 25596.99it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: neuralmind/bert-base-portuguese-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{'loss': '0.7005', 'grad_norm': '3.349', 'learning_rate': '9.245e-06', 'epoch': '0.1901'}
+{'loss': '0.6369', 'grad_norm': '5.512', 'learning_rate': '1.868e-05', 'epoch': '0.3802'}
+{'loss': '0.5695', 'grad_norm': '6.744', 'learning_rate': '1.909e-05', 'epoch': '0.5703'}
+{'loss': '0.5258', 'grad_norm': '3.436', 'learning_rate': '1.803e-05', 'epoch': '0.7605'}
+{'loss': '0.4707', 'grad_norm': '4.541', 'learning_rate': '1.698e-05', 'epoch': '0.9506'}
+{'eval_loss': '0.5186', 'eval_f1_macro': '0.7333', 'eval_runtime': '2.732', 'eval_samples_per_second': '768.8', 'eval_steps_per_second': '12.08', 'epoch': '1'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.48it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.48it/s]
+{'loss': '0.4467', 'grad_norm': '7.132', 'learning_rate': '1.592e-05', 'epoch': '1.141'}
+{'loss': '0.4242', 'grad_norm': '8.498', 'learning_rate': '1.486e-05', 'epoch': '1.331'}
+{'loss': '0.3871', 'grad_norm': '7.078', 'learning_rate': '1.381e-05', 'epoch': '1.521'}
+{'loss': '0.4213', 'grad_norm': '5.468', 'learning_rate': '1.275e-05', 'epoch': '1.711'}
+{'loss': '0.4137', 'grad_norm': '8.517', 'learning_rate': '1.169e-05', 'epoch': '1.901'}
+{'eval_loss': '0.4982', 'eval_f1_macro': '0.7511', 'eval_runtime': '2.469', 'eval_samples_per_second': '850.7', 'eval_steps_per_second': '13.37', 'epoch': '2'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.67it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.67it/s]
+{'loss': '0.3443', 'grad_norm': '7.686', 'learning_rate': '1.063e-05', 'epoch': '2.091'}
+{'loss': '0.3239', 'grad_norm': '7.93', 'learning_rate': '9.577e-06', 'epoch': '2.281'}
+{'loss': '0.3074', 'grad_norm': '5.246', 'learning_rate': '8.52e-06', 'epoch': '2.471'}
+{'loss': '0.2968', 'grad_norm': '11.31', 'learning_rate': '7.463e-06', 'epoch': '2.662'}
+{'loss': '0.292', 'grad_norm': '11.17', 'learning_rate': '6.406e-06', 'epoch': '2.852'}
+{'eval_loss': '0.5724', 'eval_f1_macro': '0.738', 'eval_runtime': '2.689', 'eval_samples_per_second': '780.9', 'eval_steps_per_second': '12.27', 'epoch': '3'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.38it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.38it/s]
+{'loss': '0.3271', 'grad_norm': '11.56', 'learning_rate': '5.349e-06', 'epoch': '3.042'}
+{'loss': '0.2584', 'grad_norm': '3.233', 'learning_rate': '4.292e-06', 'epoch': '3.232'}
+{'loss': '0.2284', 'grad_norm': '5.784', 'learning_rate': '3.235e-06', 'epoch': '3.422'}
+{'loss': '0.2394', 'grad_norm': '3.209', 'learning_rate': '2.178e-06', 'epoch': '3.612'}
+{'loss': '0.2375', 'grad_norm': '10.97', 'learning_rate': '1.121e-06', 'epoch': '3.802'}
+{'loss': '0.2033', 'grad_norm': '16.58', 'learning_rate': '6.342e-08', 'epoch': '3.992'}
+{'eval_loss': '0.6426', 'eval_f1_macro': '0.749', 'eval_runtime': '2.361', 'eval_samples_per_second': '889.6', 'eval_steps_per_second': '13.98', 'epoch': '4'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.52it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.52it/s]
+{'train_runtime': '110.6', 'train_samples_per_second': '151.9', 'train_steps_per_second': '9.512', 'train_loss': '0.3832', 'epoch': '4'}
+[curva_25] F1 val = 0.7511 em 111 s
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|##########| 199/199 [00:00<00:00, 13707.78it/s]
+[transformers] [1mBertForSequenceClassification LOAD REPORT[0m from: neuralmind/bert-base-portuguese-cased
+Key                                        | Status     | 
+-------------------------------------------+------------+-
+cls.predictions.decoder.weight             | UNEXPECTED | 
+cls.predictions.transform.dense.weight     | UNEXPECTED | 
+cls.predictions.bias                       | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED | 
+cls.predictions.transform.dense.bias       | UNEXPECTED | 
+cls.seq_relationship.bias                  | UNEXPECTED | 
+cls.seq_relationship.weight                | UNEXPECTED | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED | 
+classifier.weight                          | MISSING    | 
+classifier.bias                            | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+{'loss': '0.709', 'grad_norm': '3.167', 'learning_rate': '4.667e-06', 'epoch': '0.09524'}
+{'loss': '0.6769', 'grad_norm': '3.14', 'learning_rate': '9.429e-06', 'epoch': '0.1905'}
+{'loss': '0.5908', 'grad_norm': '9.426', 'learning_rate': '1.419e-05', 'epoch': '0.2857'}
+{'loss': '0.5392', 'grad_norm': '7.573', 'learning_rate': '1.895e-05', 'epoch': '0.381'}
+{'loss': '0.5616', 'grad_norm': '6.07', 'learning_rate': '1.959e-05', 'epoch': '0.4762'}
+{'loss': '0.5142', 'grad_norm': '3.692', 'learning_rate': '1.906e-05', 'epoch': '0.5714'}
+{'loss': '0.5122', 'grad_norm': '5.54', 'learning_rate': '1.853e-05', 'epoch': '0.6667'}
+{'loss': '0.5188', 'grad_norm': '7.75', 'learning_rate': '1.8e-05', 'epoch': '0.7619'}
+{'loss': '0.5247', 'grad_norm': '4.007', 'learning_rate': '1.747e-05', 'epoch': '0.8571'}
+{'loss': '0.4529', 'grad_norm': '7.5', 'learning_rate': '1.694e-05', 'epoch': '0.9524'}
+{'eval_loss': '0.4968', 'eval_f1_macro': '0.7399', 'eval_runtime': '2.376', 'eval_samples_per_second': '884', 'eval_steps_per_second': '13.89', 'epoch': '1'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.83it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.83it/s]
+{'loss': '0.4589', 'grad_norm': '8.084', 'learning_rate': '1.641e-05', 'epoch': '1.048'}
+{'loss': '0.3947', 'grad_norm': '3.142', 'learning_rate': '1.588e-05', 'epoch': '1.143'}
+{'loss': '0.4348', 'grad_norm': '11.82', 'learning_rate': '1.535e-05', 'epoch': '1.238'}
+{'loss': '0.411', 'grad_norm': '7.53', 'learning_rate': '1.483e-05', 'epoch': '1.333'}
+{'loss': '0.4065', 'grad_norm': '5.953', 'learning_rate': '1.43e-05', 'epoch': '1.429'}
+{'loss': '0.4187', 'grad_norm': '8.918', 'learning_rate': '1.377e-05', 'epoch': '1.524'}
+{'loss': '0.4173', 'grad_norm': '5.414', 'learning_rate': '1.324e-05', 'epoch': '1.619'}
+{'loss': '0.399', 'grad_norm': '5.596', 'learning_rate': '1.271e-05', 'epoch': '1.714'}
+{'loss': '0.4331', 'grad_norm': '3.986', 'learning_rate': '1.218e-05', 'epoch': '1.81'}
+{'loss': '0.4573', 'grad_norm': '5.723', 'learning_rate': '1.165e-05', 'epoch': '1.905'}
+{'loss': '0.4237', 'grad_norm': '6.212', 'learning_rate': '1.112e-05', 'epoch': '2'}
+{'eval_loss': '0.4656', 'eval_f1_macro': '0.7656', 'eval_runtime': '2.381', 'eval_samples_per_second': '881.8', 'eval_steps_per_second': '13.86', 'epoch': '2'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.56it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.56it/s]
+{'loss': '0.3137', 'grad_norm': '4.535', 'learning_rate': '1.059e-05', 'epoch': '2.095'}
+{'loss': '0.3032', 'grad_norm': '11.54', 'learning_rate': '1.006e-05', 'epoch': '2.19'}
+{'loss': '0.3262', 'grad_norm': '5.425', 'learning_rate': '9.534e-06', 'epoch': '2.286'}
+{'loss': '0.333', 'grad_norm': '6.743', 'learning_rate': '9.005e-06', 'epoch': '2.381'}
+{'loss': '0.3165', 'grad_norm': '7.573', 'learning_rate': '8.476e-06', 'epoch': '2.476'}
+{'loss': '0.2943', 'grad_norm': '4.382', 'learning_rate': '7.947e-06', 'epoch': '2.571'}
+{'loss': '0.3328', 'grad_norm': '3.156', 'learning_rate': '7.418e-06', 'epoch': '2.667'}
+{'loss': '0.2753', 'grad_norm': '3.912', 'learning_rate': '6.889e-06', 'epoch': '2.762'}
+{'loss': '0.3235', 'grad_norm': '6.269', 'learning_rate': '6.36e-06', 'epoch': '2.857'}
+{'loss': '0.3046', 'grad_norm': '9.317', 'learning_rate': '5.831e-06', 'epoch': '2.952'}
+{'eval_loss': '0.5567', 'eval_f1_macro': '0.7603', 'eval_runtime': '2.386', 'eval_samples_per_second': '880.1', 'eval_steps_per_second': '13.83', 'epoch': '3'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.38it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.38it/s]
+{'loss': '0.2944', 'grad_norm': '4.483', 'learning_rate': '5.302e-06', 'epoch': '3.048'}
+{'loss': '0.233', 'grad_norm': '10.1', 'learning_rate': '4.772e-06', 'epoch': '3.143'}
+{'loss': '0.2232', 'grad_norm': '0.3484', 'learning_rate': '4.243e-06', 'epoch': '3.238'}
+{'loss': '0.2056', 'grad_norm': '5.749', 'learning_rate': '3.714e-06', 'epoch': '3.333'}
+{'loss': '0.2381', 'grad_norm': '5.806', 'learning_rate': '3.185e-06', 'epoch': '3.429'}
+{'loss': '0.2306', 'grad_norm': '10.42', 'learning_rate': '2.656e-06', 'epoch': '3.524'}
+{'loss': '0.2215', 'grad_norm': '10.04', 'learning_rate': '2.127e-06', 'epoch': '3.619'}
+{'loss': '0.1762', 'grad_norm': '6.086', 'learning_rate': '1.598e-06', 'epoch': '3.714'}
+{'loss': '0.2695', 'grad_norm': '14.77', 'learning_rate': '1.069e-06', 'epoch': '3.81'}
+{'loss': '0.2236', 'grad_norm': '4.621', 'learning_rate': '5.397e-07', 'epoch': '3.905'}
+{'loss': '0.1937', 'grad_norm': '39.34', 'learning_rate': '1.058e-08', 'epoch': '4'}
+{'eval_loss': '0.6472', 'eval_f1_macro': '0.7644', 'eval_runtime': '2.405', 'eval_samples_per_second': '873.3', 'eval_steps_per_second': '13.72', 'epoch': '4'}
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.70it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  2.70it/s]
+{'train_runtime': '191.1', 'train_samples_per_second': '175.8', 'train_steps_per_second': '10.99', 'train_loss': '0.3783', 'epoch': '4'}
+[curva_50] F1 val = 0.7656 em 192 s
+fim dos experimentos
+saida=0

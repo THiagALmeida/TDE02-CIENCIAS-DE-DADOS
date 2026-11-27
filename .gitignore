@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+saida_treino/
+modelo/
+dados/*.zip
+dados/*.csv
+resultados/treino.log
+modelos/
+.cache_hf/

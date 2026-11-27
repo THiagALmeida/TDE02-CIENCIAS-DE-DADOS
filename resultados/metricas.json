@@ -1,0 +1,193 @@
+{
+  "modelos": {
+    "TF-IDF + Reg. Logística": {
+      "acuracia": 0.72,
+      "precisao_toxico": 0.714765100671141,
+      "revocacao_toxico": 0.6574074074074074,
+      "f1_toxico": 0.684887459807074,
+      "f1_nao_toxico": 0.7480719794344473,
+      "f1_macro": 0.7164797196207606,
+      "roc_auc": 0.8070440416776113,
+      "brier": 0.18019035621782137,
+      "f1_macro_ic95": [
+        0.6973018234322499,
+        0.7354183787232034
+      ]
+    },
+    "BERTimbau (fine-tuning)": {
+      "acuracia": 0.7666666666666667,
+      "precisao_toxico": 0.7317307692307692,
+      "revocacao_toxico": 0.7829218106995884,
+      "f1_toxico": 0.7564612326043738,
+      "f1_nao_toxico": 0.7760511882998172,
+      "f1_macro": 0.7662562104520956,
+      "roc_auc": 0.8577255348334939,
+      "brier": 0.1592120698486496,
+      "f1_macro_ic95": [
+        0.7494579357027885,
+        0.78425557792668
+      ]
+    }
+  },
+  "diferenca_bert_menos_baseline": {
+    "ic95": [
+      0.7494579357027885,
+      0.78425557792668
+    ],
+    "dif_ic95": [
+      0.030853621975965743,
+      0.06861309999771391
+    ],
+    "p_dif_menor_igual_zero": 0.0
+  },
+  "mcnemar": {
+    "tabela": [
+      [
+        1351,
+        259
+      ],
+      [
+        161,
+        329
+      ]
+    ],
+    "estatistica": 22.402380952380952,
+    "p_valor": 2.210997484715207e-06
+  },
+  "sem_duplicados": {
+    "n": 2070,
+    "TF-IDF + Reg. Logística": 0.7170956993325457,
+    "BERTimbau (fine-tuning)": 0.7680897936634646
+  },
+  "artigo": {
+    "f1_macro_artigo": 0.76,
+    "dentro_do_ic95": true
+  },
+  "juncao_votos": 1.0,
+  "revocacao_por_grupo": [
+    {
+      "grupo": "homofobia",
+      "modelo": "BERTimbau",
+      "n": 35,
+      "revocacao": 0.7428571428571429,
+      "ic_lo": 0.5793037572935127,
+      "ic_hi": 0.8583713127344985
+    },
+    {
+      "grupo": "homofobia",
+      "modelo": "TF-IDF",
+      "n": 35,
+      "revocacao": 0.6,
+      "ic_lo": 0.43572419581519467,
+      "ic_hi": 0.7444949506669274
+    },
+    {
+      "grupo": "obscenidade",
+      "modelo": "BERTimbau",
+      "n": 697,
+      "revocacao": 0.8378766140602583,
+      "ic_lo": 0.8086745933773026,
+      "ic_hi": 0.8633745543901815
+    },
+    {
+      "grupo": "obscenidade",
+      "modelo": "TF-IDF",
+      "n": 697,
+      "revocacao": 0.7044476327116213,
+      "ic_lo": 0.6695262053994424,
+      "ic_hi": 0.7371277375171883
+    },
+    {
+      "grupo": "insulto",
+      "modelo": "BERTimbau",
+      "n": 444,
+      "revocacao": 0.8063063063063063,
+      "ic_lo": 0.7669828814477033,
+      "ic_hi": 0.8403747199899478
+    },
+    {
+      "grupo": "insulto",
+      "modelo": "TF-IDF",
+      "n": 444,
+      "revocacao": 0.7207207207207207,
+      "ic_lo": 0.6772318002108263,
+      "ic_hi": 0.7604229420015988
+    },
+    {
+      "grupo": "racismo",
+      "modelo": "BERTimbau",
+      "n": 17,
+      "revocacao": 0.47058823529411764,
+      "ic_lo": 0.26164801196088106,
+      "ic_hi": 0.6903710268845051
+    },
+    {
+      "grupo": "racismo",
+      "modelo": "TF-IDF",
+      "n": 17,
+      "revocacao": 0.4117647058823529,
+      "ic_lo": 0.21610786039131383,
+      "ic_hi": 0.6399492561448447
+    },
+    {
+      "grupo": "misoginia",
+      "modelo": "BERTimbau",
+      "n": 44,
+      "revocacao": 0.8181818181818182,
+      "ic_lo": 0.6803916324485767,
+      "ic_hi": 0.9048730744174144
+    },
+    {
+      "grupo": "misoginia",
+      "modelo": "TF-IDF",
+      "n": 44,
+      "revocacao": 0.6590909090909091,
+      "ic_lo": 0.5113886797193951,
+      "ic_hi": 0.7812436737136005
+    },
+    {
+      "grupo": "xenofobia",
+      "modelo": "BERTimbau",
+      "n": 19,
+      "revocacao": 0.3684210526315789,
+      "ic_lo": 0.19149272376273843,
+      "ic_hi": 0.5896084250184328
+    },
+    {
+      "grupo": "xenofobia",
+      "modelo": "TF-IDF",
+      "n": 19,
+      "revocacao": 0.3684210526315789,
+      "ic_lo": 0.19149272376273843,
+      "ic_hi": 0.5896084250184328
+    },
+    {
+      "grupo": "consenso 1/3",
+      "modelo": "BERTimbau",
+      "n": 547,
+      "revocacao": 0.70018281535649,
+      "ic_lo": 0.6604984734230648,
+      "ic_hi": 0.7370749850811587
+    },
+    {
+      "grupo": "consenso 2/3",
+      "modelo": "BERTimbau",
+      "n": 297,
+      "revocacao": 0.8619528619528619,
+      "ic_lo": 0.8180777713065581,
+      "ic_hi": 0.896584030784642
+    },
+    {
+      "grupo": "consenso 3/3",
+      "modelo": "BERTimbau",
+      "n": 127,
+      "revocacao": 0.9606299212598425,
+      "ic_lo": 0.9111425632265358,
+      "ic_hi": 0.9830684522303219
+    }
+  ],
+  "erros": {
+    "falsos_positivos": 279,
+    "falsos_negativos": 211
+  }
+}

@@ -1,0 +1,1 @@
+{"modelo": "neuralmind/bert-base-portuguese-cased", "lr": 2e-05, "epocas": 4, "prefixo": "base", "lr_base": 2e-05, "sementes": [42, 7, 2026], "large_falhou": ["large_lr1e-05", "large_lr2e-05"]}

@@ -1,0 +1,116 @@
+{
+  "classes": {
+    "divisoes": [
+      {
+        "divisao": "treino",
+        "n": 16800,
+        "toxicos": 7375,
+        "proporcao": 0.43898809523809523,
+        "ic95": [
+          0.4314985252038362,
+          0.44650556167115557
+        ]
+      },
+      {
+        "divisao": "validacao",
+        "n": 2100,
+        "toxicos": 908,
+        "proporcao": 0.43238095238095237,
+        "ic95": [
+          0.41133452966179074,
+          0.45367431891312104
+        ]
+      },
+      {
+        "divisao": "teste",
+        "n": 2100,
+        "toxicos": 972,
+        "proporcao": 0.46285714285714286,
+        "ic95": [
+          0.4416180717155851,
+          0.4842318591917609
+        ]
+      }
+    ],
+    "qui2": 4.9720457617400555,
+    "gl": 2,
+    "p_valor": 0.08324036597267935
+  },
+  "vazamento": {
+    "treino_teste": 30,
+    "treino_validacao": 18
+  },
+  "comprimento": {
+    "mediana_toxico": 12.0,
+    "mediana_nao_toxico": 12.0,
+    "media_toxico": 15.417627118644068,
+    "media_nao_toxico": 15.777506631299735,
+    "U": 34274472.5,
+    "p_valor": 0.12340376449413092,
+    "efeito_r_rank_biserial": 0.01381727284988532
+  },
+  "tokens": {
+    "p50": 24.0,
+    "p95": 74.0,
+    "p99": 100.0,
+    "fracao_acima_128": 0.0020833333333333333
+  },
+  "categorias": [
+    {
+      "categoria": "homofobia",
+      "com_voto": 344,
+      "unanimes_3": 74,
+      "unanimes_esperado_indep": 0.017601795918367347,
+      "kappa_fleiss": 0.5411280383879199
+    },
+    {
+      "categoria": "obscenidade",
+      "com_voto": 6652,
+      "unanimes_3": 612,
+      "unanimes_esperado_indep": 75.8704748436214,
+      "kappa_fleiss": 0.26194325101208216
+    },
+    {
+      "categoria": "insulto",
+      "com_voto": 4385,
+      "unanimes_3": 517,
+      "unanimes_esperado_indep": 26.07090383900227,
+      "kappa_fleiss": 0.3599500895339428
+    },
+    {
+      "categoria": "racismo",
+      "com_voto": 138,
+      "unanimes_3": 6,
+      "unanimes_esperado_indep": 0.0004657120181405896,
+      "kappa_fleiss": 0.25213614683384145
+    },
+    {
+      "categoria": "misoginia",
+      "com_voto": 463,
+      "unanimes_3": 29,
+      "unanimes_esperado_indep": 0.02050395775594188,
+      "kappa_fleiss": 0.2986420841683292
+    },
+    {
+      "categoria": "xenofobia",
+      "com_voto": 151,
+      "unanimes_3": 15,
+      "unanimes_esperado_indep": 0.0007557665238935081,
+      "kappa_fleiss": 0.343987965149877
+    }
+  ],
+  "planejamento": {
+    "ToLD-Br": {
+      "n_teste": 2100,
+      "margem_95": 0.0182666472019361
+    },
+    "Fake.br": {
+      "n_teste": 1440,
+      "margem_95": 0.0220590722077486
+    },
+    "HateBR": {
+      "n_teste": 1400,
+      "margem_95": 0.02237198247809076
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "busca_C": {
+    "0.25": 0.6917337675809615,
+    "0.5": 0.7186333620442147,
+    "1": 0.7326319619297661,
+    "2": 0.731854957526162,
+    "4": 0.7356539139438429,
+    "8": 0.7262608653700744
+  },
+  "melhor_C": 4,
+  "vocabulario": 31999,
+  "termos_mais_toxicos": [
+    "cu",
+    "porra",
+    "fuder",
+    "buceta",
+    "pau",
+    "foder",
+    "babaca",
+    "caralho",
+    "puta",
+    "piranha",
+    "fdp",
+    "burro",
+    "vagabundo",
+    "viado",
+    "fudido"
+  ],
+  "termos_menos_toxicos": [
+    "n茫o",
+    "amo esse",
+    "flor",
+    "certo",
+    "deusa",
+    "essa merda",
+    "caralho pqp",
+    "parte",
+    "morreu",
+    "mas eu",
+    "bts",
+    "t谩",
+    "real",
+    "já tô",
+    "quebrando"
+  ]
+}
